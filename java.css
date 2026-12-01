@@ -5,3 +5,7 @@
 .pass {
     color: green;
 }
+
+.highlight {
+    background-color: aqua;
+}
