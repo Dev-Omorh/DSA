@@ -1,7 +1,13 @@
-import Counter from "./class.js";
+const form = document.getElementById("resultForm")
 
-const counter = new Counter();
+form.addEventListener("submit", function (event) {
+    event.preventDefault();
 
-console.log(counter.value);
-counter.increment();
-console.log(counter.value);
+    const newResult = {
+        student: document.getElementById("student").value,
+        subject: document.getElementById("subject").value,
+        score: document.getElementById("score").valueAsNumber
+    };
+
+    console.log(newResult)
+});
